@@ -1,36 +1,69 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SkillBridge Institute — Client Website
+
+A modern, professional website for a training & digital marketing business. Built with **Next.js 15**, **TypeScript**, and **Tailwind CSS**.
+
+Inspired by the structure and conversion flow of ed-tech platforms like IIM Skills, but with **original branding, content, and a cleaner, more professional design**.
+
+## Features
+
+- Responsive single-page marketing site
+- Training programs with category filters
+- Digital marketing agency services section
+- Testimonials, team, alumni, and FAQ
+- Lead capture contact form
+- WhatsApp floating CTA
+- Easy content customization via `src/lib/data.ts`
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+cd website
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Customization
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Edit **`src/lib/data.ts`** to update:
 
-## Learn More
+- Company name, contact details, and tagline
+- Course programs and categories
+- Digital marketing services
+- Team members, testimonials, and alumni
+- FAQ content and footer links
 
-To learn more about Next.js, take a look at the following resources:
+Edit **`src/app/globals.css`** for brand colors.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Build for Production
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm run build
+npm start
+```
 
-## Deploy on Vercel
+## Project Structure
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```
+website/
+├── src/
+│   ├── app/
+│   │   ├── globals.css      # Design system & theme
+│   │   ├── layout.tsx       # Root layout & fonts
+│   │   └── page.tsx         # Homepage
+│   ├── components/          # UI sections
+│   └── lib/
+│       └── data.ts          # All site content (edit here!)
+└── package.json
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Improvements Over Reference Site
+
+- Cleaner typography (Inter + Plus Jakarta Sans)
+- No broken stat counters or duplicate carousels
+- Honest, professional copy without exaggerated claims
+- Dedicated digital marketing services section
+- Better whitespace and visual hierarchy
+- Modular, maintainable component architecture
+- All content is original and easily replaceable
